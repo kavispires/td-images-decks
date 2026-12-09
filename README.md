@@ -1,3 +1,3 @@
-TD Image Decks
+TD Images Decks
 
 `td-*` decks
